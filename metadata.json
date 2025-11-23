@@ -1,0 +1,5 @@
+{
+  "name": "DocuMind RAG",
+  "description": "Upload a PDF and ask questions about its content using Gemini 2.5 Flash's long-context capabilities.",
+  "requestFramePermissions": []
+}
